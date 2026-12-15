@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=cliplay
+GenericName=Offline Music Player
+Comment=Offline-first Winamp-inspired terminal music player for Omarchy
+Exec=cliplay
+Terminal=true
+Categories=AudioVideo;Audio;Player;
+Keywords=music;audio;player;offline;omarchy;

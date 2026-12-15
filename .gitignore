@@ -1,0 +1,24 @@
+# Compiled binaries
+/cliplay
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test & coverage artifacts
+*.test
+*.out
+coverage.*
+
+# Logs & temp files
+*.log
+*.tmp
+.DS_Store
+*~
+*.swp
+*.swo
+
+# Editor directories
+.vscode/
+.idea/
